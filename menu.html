@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | Eatery Verse</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="brand">
+      <img src="assets/images/logo.png" alt="Eatery Verse Logo" class="logo" />
+      <span class="site-name">Eatery Verse</span>
+    </div>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <!-- Menu Section -->
+  <section class="menu">
+    <h1>Our Menu</h1>
+    <div class="menu-grid">
+      <!-- Example Item -->
+      <div class="menu-item">
+        <img src="assets/images/dish1.jpg" alt="Grilled Chicken" />
+        <h3>Grilled Chicken</h3>
+        <p>Served with fresh veggies and sauce</p>
+        <span class="price">GH₵ 45</span>
+        <a href="https://wa.me/233502180586?text=I%20want%20to%20order%20Grilled%20Chicken" class="btn">Order via WhatsApp</a>
+      </div>
+
+      <div class="menu-item">
+        <img src="assets/images/dish2.jpg" alt="Veggie Pizza" />
+        <h3>Veggie Pizza</h3>
+        <p>Loaded with cheese and fresh toppings</p>
+        <span class="price">GH₵ 60</span>
+        <a href="https://wa.me/233502180586?text=I%20want%20to%20order%20Veggie%20Pizza" class="btn">Order via WhatsApp</a>
+      </div>
+
+      <div class="menu-item">
+        <img src="assets/images/dish3.jpg" alt="Fruit Smoothie" />
+        <h3>Fruit Smoothie</h3>
+        <p>Refreshing blend of tropical fruits</p>
+        <span class="price">GH₵ 25</span>
+        <a href="https://wa.me/233502180586?text=I%20want%20to%20order%20Fruit%20Smoothie" class="btn">Order via WhatsApp</a>
+      </div>
+      <div class="menu-item">
+        <img src="assets/images/dish4.jpg" alt="Fried Rice" />
+        <h3>Fried Rice</h3>
+        <p>Savory fried rice tossed with mixed vegetables and your choice of chicken, beef, or shrimp.</p>
+        <span class="price">GH₵ 100</span>
+        <a href="https://wa.me/233502180586?text=I%20want%20to%20order%Fried%Rice" class="btn">Order via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Eatery Verse. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

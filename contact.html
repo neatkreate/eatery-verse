@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Eatery Verse</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="brand">
+      <img src="assets/images/logo.png" alt="Eatery Verse Logo" class="logo" />
+      <span class="site-name">Eatery Verse</span>
+    </div>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h1>Contact & Reservations</h1>
+    <p>We’d love to hear from you! Reserve a table or reach out directly.</p>
+
+    <div class="contact-grid">
+      <!-- Reservation Form -->
+      <form class="reservation-form" id="reservationForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required />
+
+        <label for="date">Date</label>
+        <input type="date" id="date" required />
+
+        <label for="time">Time</label>
+        <input type="time" id="time" required />
+
+        <label for="guests">Guests</label>
+        <input type="number" id="guests" min="1" required />
+
+        <button type="submit" class="btn">Reserve Table</button>
+      </form>
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p><strong>Phone:</strong> +233 502 180 856</p>
+        <p><strong>Email:</strong> info@eateryverse.com</p>
+        <p><strong>Address:</strong> Abesim-Nkran, Bono Region, Ghana</p>
+        <a href="https://wa.me/233502180586?text=Hello%20Eatery%20Verse%2C%20I%20want%20to%20make%20a%20reservation" class="btn">Chat on WhatsApp</a>
+      </div>
+    </div>
+    <!-- Map Embed -->
+    <div class="map">
+      <iframe
+        class="map-iframe"
+        src="https://maps.google.com/maps?q=Abesim-Nkran%20Bono%20Region%20Ghana&z=15&output=embed"
+        width="100%" height="300" title="Eatery Verse location map" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Eatery Verse. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Simple reservation form handler
+    document.getElementById('reservationForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you! Your reservation request has been received.');
+    });
+  </script>
+</body>
+</html>
